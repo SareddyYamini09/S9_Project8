@@ -1,17 +1,24 @@
-import { BrowserRouter, Route, Routes } from "react-router-dom"
-import Master from "./components/Master"
-import Temperature from "./components/Temperature"
+import ProductGrid from "./components/ProductGrid";
 
 function App() {
   return (
-    <>
-      <BrowserRouter>
-        <Routes>
-          <Route path="/" element={<Master />} />
-          <Route path="/temperature" element={<Temperature />} />         
-        </Routes>
-      </BrowserRouter>
-    </>
-  )
+    <div className="app">
+      <header className="header">
+        <div className="logo">Page & Pixel</div>
+
+        <div className="header-center">
+          <input className="search" placeholder="Search books..." />
+          <span className="cart">🛒 0</span>
+        </div>
+      </header>
+
+      <ProductGrid />
+
+      <footer className="footer">
+        <p>© Page & Pixel</p>
+      </footer>
+    </div>
+  );
 }
-export default App
+
+export default App;
